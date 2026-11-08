@@ -4,8 +4,7 @@
 
 This repository documents a structured preparation path for graduate study in
 financial engineering, with Baruch College MFE as a long-term target for
-2030. It is an evidence-based learning portfolio, not a claim that any
-admission requirement is guaranteed or permanently fixed.
+2030.
 
 ## What is already demonstrated
 
@@ -79,7 +78,6 @@ templates/                  Reusable project and report templates
 
 ### Stage 4 — Application preparation
 
-- [ ] Re-check official requirements for the actual application year.
 - [ ] Complete English-test and GRE/GMAT preparation if required.
 - [ ] Select two or three strongest projects for the portfolio.
 - [ ] Prepare an evidence-based CV, statement, and recommendation strategy.
@@ -107,13 +105,11 @@ python 06_Projects/01_monte_carlo_basics/pi_estimation.py --samples 1000000 --se
 The command prints the estimate, absolute error, and runtime, and generates a
 convergence chart under `06_Projects/01_monte_carlo_basics/results/`.
 
-## Important disclaimer
+## Disclaimer
 
 This is an educational research portfolio, not investment advice. Backtests
 and simulated prices are sensitive to data quality, parameter selection,
-execution assumptions, and market regime. Future admission policies and
-program requirements must be verified from official sources in the relevant
-application cycle.
+execution assumptions, and market regime.
 
 ---
 

@@ -1,8 +1,6 @@
 # Application Evidence
 
-This directory organizes evidence for future graduate applications. It is not
-an official checklist and must be updated against the target program's
-official requirements in the relevant application cycle.
+This directory organizes evidence for future graduate applications.
 
 ## Evidence categories
 
@@ -16,18 +14,14 @@ official requirements in the relevant application cycle.
 │   └── skills_matrix.md
 ├── research/
 │   └── project_index.md
-├── experience/
-│   └── internships_and_research.md
-└── requirements/
-    └── verification_log.md
+└── experience/
+    └── internships_and_research.md
 ```
 
 ## Evidence standard
 
 For each course or skill, keep the course name, credit hours, syllabus topics,
-grade when available, and the source of the information. Do not label a
-course as an official equivalent without confirmation from the receiving
-program.
+grade when available, and the source of the information.
 
 ## Current preparation categories
 
