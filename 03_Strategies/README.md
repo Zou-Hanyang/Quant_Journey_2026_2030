@@ -1,16 +1,24 @@
-# Strategy Research
+# Dual Moving Average Strategy
 
-Each strategy study should document:
+A foundational quantitative trading strategy implemented in Python.
 
-- Research question and economic motivation
-- Data source, frequency, date range, and cleaning rules
-- Signal and position definitions
-- Execution timing and protection against look-ahead bias
-- Transaction costs and benchmark
-- Performance and risk metrics
-- In-sample/out-of-sample design
-- Limitations and reproducibility instructions
+## Features
+- Simulates stock price using Geometric Brownian Motion (GBM).
+- Calculates 5-day and 20-day moving averages.
+- **Signal Generation**: Generates buy (Golden Cross) and sell (Death Cross) signals.
+- **Look-ahead Bias Prevention**: Strictly uses `.shift(1)` to ensure trading decisions are only based on previous days' data.
+- Visualizes price, MAs, and signals using Matplotlib.
 
-The current first study is [`First_Strategy_Research.ipynb`](First_Strategy_Research.ipynb).
-It is a baseline moving-average experiment, not evidence of a deployable
-trading strategy.
+## Project Structure
+- `ma_crossover.py`: Main script containing data simulation, strategy logic, and plotting.
+- `ma_crossover_preview.png`: Generated chart showing the strategy's performance.
+
+## Preview
+
+![Dual moving average strategy preview](ma_crossover_preview.png)
+
+## How to run
+
+1. Install required dependencies:
+```bash
+pip install pandas numpy matplotlib
