@@ -91,7 +91,7 @@ plt.tight_layout()  # Adjust layout to prevent clipping
 
 # Save the output plot to the same directory as the script
 plt.savefig(
-    Path(__file__).with_name("ma_crossover_preview.png"),
+    Path(__file__).with_name("result_plot.png"),
     dpi=150,
     bbox_inches="tight",  # Ensure no labels are cut off
 )

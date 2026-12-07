@@ -1,7 +1,6 @@
 # Strategy Research
 
 Each strategy study should document:
-
 - Research question and economic motivation
 - Data source, frequency, date range, and cleaning rules
 - Signal and position definitions
@@ -11,6 +10,4 @@ Each strategy study should document:
 - In-sample/out-of-sample design
 - Limitations and reproducibility instructions
 
-The current first study is [`First_Strategy_Research.ipynb`](First_Strategy_Research.ipynb).
-It is a baseline moving-average experiment, not evidence of a deployable
-trading strategy.
+The current first study is located in the [`01_Dual_MA_Strategy`](01_Dual_MA_Strategy/) folder.
