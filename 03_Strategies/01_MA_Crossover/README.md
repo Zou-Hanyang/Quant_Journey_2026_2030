@@ -1,24 +1,23 @@
 # Dual Moving Average Strategy
 
-A foundational quantitative trading strategy implemented in Python.
+## 1. Research Question and Motivation
+Can a simple trend-following strategy (5-day MA crossing 20-day MA) capture upward momentum while avoiding whipsaws in a simulated market?
 
-## Features
-- Simulates stock price using Geometric Brownian Motion (GBM).
-- Calculates 5-day and 20-day moving averages.
-- **Signal Generation**: Generates buy (Golden Cross) and sell (Death Cross) signals.
-- **Look-ahead Bias Prevention**: Strictly uses `.shift(1)` to ensure trading decisions are only based on previous days' data.
-- Visualizes price, MAs, and signals using Matplotlib.
+## 2. Data Source & Assumptions
+- **Data**: Generated using Geometric Brownian Motion (GBM) with `S0=100`, `r=0.05`, `sigma=0.2` for isolated unit testing.
+- **Frequency**: Daily (252 trading days).
 
-## Project Structure
-- `ma_crossover.py`: Main script containing data simulation, strategy logic, and plotting.
-- `ma_crossover_preview.png`: Generated chart showing the strategy's performance.
+## 3. Signal and Position Definitions
+- **Signal**: 
+  - `1` (Buy): 5-day MA crosses above 20-day MA (Golden Cross).
+  - `-1` (Sell): 5-day MA crosses below 20-day MA (Death Cross).
 
-## Preview
+## 4. Execution Timing & Protection
+- Strictly uses `df['Signal'].shift(1)` to ensure orders are executed on the *next* day, eliminating look-ahead bias.
 
-![Dual moving average strategy preview](ma_crossover_preview.png)
+## 5. Performance & Limitations
+- **Result**: Successfully identifies major trend shifts (see `result_plot.png`).
+- **Limitation**: This basic version does not include transaction costs or slippage. 
+- **Next Step**: Integrate real market data (e.g., AKShare) and calculate Sharpe Ratio / Max Drawdown.
 
-## How to run
-
-1. Install required dependencies:
-```bash
-pip install pandas numpy matplotlib
+![Result Plot](result_plot.png)
