@@ -27,6 +27,4 @@ All projects in this portfolio are built to answer five questions:
 
 ## 📬 Contact
 - **GitHub**: [@Zou-Hanyang](https://github.com/Zou-Hanyang)
-- **Email**: your.email@example.com  *(zouhanyang0724@outlook.com)*
-
-*(For a detailed four-year execution plan, see [ROADMAP.md](./ROADMAP.md))*
+- **Email**:*zouhanyang0724@outlook.com*
